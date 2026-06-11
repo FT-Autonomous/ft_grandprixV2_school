@@ -1,0 +1,5 @@
+mujoco>=3.3.2
+numpy>=2.2.5
+pillow>=11.2.1
+pygame>=2.6.1
+svg-path>=6.3

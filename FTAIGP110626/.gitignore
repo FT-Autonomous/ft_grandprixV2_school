@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.rendered/
+student_exe/build/
+_LOCAL_ARCHIVE_IGNORE_FOR_REPO_UPLOAD/

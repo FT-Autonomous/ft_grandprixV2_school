@@ -1,0 +1,62 @@
+display_name = "Alpine Run"
+base_track = "track"
+preview = "preview.png"
+
+[defaults]
+track_scale = 1.0
+half_width = 1.85
+curb_width = 0.24
+wall_gap = 0.28
+wall_height = 1.02
+wall_thickness = 0.20
+panel_length = 1.10
+elevation_scale = 1.0
+bank_scale = 1.0
+terrain_height_scale = 1.0
+terrain_blend_radius = 6.0
+road_height_smoothing = 0.72
+bank_smoothing = 0.58
+
+[elevation]
+points = [
+  { progress = 0.00, height = 0.0 },
+  { progress = 0.07, height = 0.8 },
+  { progress = 0.13, height = 2.2 },
+  { progress = 0.19, height = 4.6 },
+  { progress = 0.24, height = 5.4 },
+  { progress = 0.29, height = 3.0 },
+  { progress = 0.34, height = 1.1 },
+  { progress = 0.40, height = 2.0 },
+  { progress = 0.47, height = 4.8 },
+  { progress = 0.55, height = 6.2 },
+  { progress = 0.61, height = 3.4 },
+  { progress = 0.68, height = 1.4 },
+  { progress = 0.74, height = 5.6 },
+  { progress = 0.80, height = 7.2 },
+  { progress = 0.86, height = 4.0 },
+  { progress = 0.92, height = 0.9 },
+  { progress = 1.00, height = 0.0 },
+]
+
+[bank]
+points = [
+  { progress = 0.00, degrees = 0.0 },
+  { progress = 0.10, degrees = 7.0 },
+  { progress = 0.18, degrees = 3.0 },
+  { progress = 0.24, degrees = -8.0 },
+  { progress = 0.31, degrees = -10.0 },
+  { progress = 0.39, degrees = 4.0 },
+  { progress = 0.47, degrees = 10.0 },
+  { progress = 0.58, degrees = 6.0 },
+  { progress = 0.66, degrees = -9.0 },
+  { progress = 0.74, degrees = -12.0 },
+  { progress = 0.84, degrees = 8.0 },
+  { progress = 0.92, degrees = 4.0 },
+  { progress = 1.00, degrees = 0.0 },
+]
+
+[terrain]
+heightmap = "terrain-height.png"
+world_size = 72.0
+height_scale = 5.5
+mesh_resolution = 48

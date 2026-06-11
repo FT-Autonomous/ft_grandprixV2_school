@@ -1,0 +1,64 @@
+display_name = "Summit Spine"
+base_track = "track"
+preview = "preview.png"
+
+[defaults]
+track_scale = 1.0
+half_width = 1.95
+curb_width = 0.24
+wall_gap = 0.30
+wall_height = 1.04
+wall_thickness = 0.20
+panel_length = 1.05
+elevation_scale = 1.0
+bank_scale = 1.0
+terrain_height_scale = 1.0
+terrain_blend_radius = 6.5
+road_height_smoothing = 0.62
+bank_smoothing = 0.52
+
+[elevation]
+points = [
+  { progress = 0.00, height = 0.0 },
+  { progress = 0.05, height = 2.4 },
+  { progress = 0.11, height = 7.0 },
+  { progress = 0.17, height = 10.8 },
+  { progress = 0.22, height = 12.8 },
+  { progress = 0.27, height = 9.0 },
+  { progress = 0.33, height = 2.2 },
+  { progress = 0.39, height = -1.2 },
+  { progress = 0.46, height = 2.6 },
+  { progress = 0.52, height = 7.8 },
+  { progress = 0.59, height = 11.8 },
+  { progress = 0.66, height = 8.2 },
+  { progress = 0.72, height = 2.0 },
+  { progress = 0.78, height = -2.0 },
+  { progress = 0.84, height = 3.8 },
+  { progress = 0.90, height = 6.8 },
+  { progress = 0.95, height = 1.4 },
+  { progress = 1.00, height = 0.0 },
+]
+
+[bank]
+points = [
+  { progress = 0.00, degrees = 0.0 },
+  { progress = 0.07, degrees = -8.0 },
+  { progress = 0.15, degrees = 2.0 },
+  { progress = 0.21, degrees = 8.0 },
+  { progress = 0.29, degrees = 12.0 },
+  { progress = 0.37, degrees = 4.0 },
+  { progress = 0.45, degrees = -10.0 },
+  { progress = 0.56, degrees = -4.0 },
+  { progress = 0.63, degrees = -8.0 },
+  { progress = 0.71, degrees = 6.0 },
+  { progress = 0.80, degrees = 11.0 },
+  { progress = 0.89, degrees = 9.0 },
+  { progress = 0.94, degrees = -4.0 },
+  { progress = 1.00, degrees = 0.0 },
+]
+
+[terrain]
+heightmap = "terrain-height.png"
+world_size = 78.0
+height_scale = 7.5
+mesh_resolution = 56
