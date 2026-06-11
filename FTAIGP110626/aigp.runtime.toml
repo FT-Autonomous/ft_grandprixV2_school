@@ -1,0 +1,37 @@
+# Formula Trinity GP runtime config
+#
+# Edit this file before launch if you want to trade visual fidelity for speed.
+# The shipped defaults are balanced for smooth testing on typical machines.
+
+[runtime]
+
+# Boot world mode.
+# standard keeps the original flat runtime.
+# advanced loads the 3D hill/bank runtime and only shows advanced tracks in the Track tab.
+world_mode = "standard"
+
+# Default advanced track loaded when world_mode = "advanced" and no --track is passed.
+default_advanced_track = "alpine"
+
+# Visual scene render cap for the MuJoCo viewer.
+# This does NOT change the backend physics rate.
+# Recommended values: 30, 60, 90, 120
+scene_render_hz = 60
+
+# Internal MuJoCo render scale.
+# 0.80 is the shipped default.
+# Lower values render fewer pixels and then upscale them in the viewer.
+# Keep this between 0.55 and 1.00.
+render_scale = 0.80
+
+# False keeps the full wall/curb scene used by the default viewer.
+# True rebuilds the visual scene with fewer wall and curb panels for lighter testing.
+# Leave this off for final race presentations or when you want full scene fidelity.
+reduced_scene_complexity = false
+
+# WARNING:
+# Changing physics_hz or sensor_hz changes how cars interact with the world,
+# how often drivers receive lidar, and how existing bots will behave.
+# Leave these at the defaults unless you know exactly why you are changing them.
+physics_hz = 120
+sensor_hz = 60

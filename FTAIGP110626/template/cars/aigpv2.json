@@ -1,0 +1,23 @@
+[
+  {
+    "driver": "drivers.minimal_centerline",
+    "name": "Min Center",
+    "primary": "royalblue",
+    "secondary": "white",
+    "icon": "white.png"
+  },
+  {
+    "driver": "drivers.ultimate",
+    "name": "Ultimate",
+    "primary": "silver",
+    "secondary": "trinityred",
+    "icon": "white.png"
+  },
+  {
+    "driver": "drivers.simple_track_attack",
+    "name": "Track Attack",
+    "primary": "forestgreen",
+    "secondary": "gold",
+    "icon": "white.png"
+  }
+]
